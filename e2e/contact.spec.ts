@@ -75,6 +75,7 @@ test("/contact without a type selects nothing; required fields report errors on 
 for (const [route, heading] of [
   ["/recruit", "採用情報"],
   ["/privacy", "個人情報保護方針"],
+  ["/links", "リンク集"],
 ] as const) {
   test(`${route} renders without errors`, async ({ page }) => {
     const errors = watchErrors(page);

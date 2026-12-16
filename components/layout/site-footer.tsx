@@ -24,7 +24,7 @@ export async function SiteFooter() {
           )}
         </div>
         <nav aria-label="フッターナビゲーション" className="grid grid-cols-2 gap-3 text-sm">
-          {[...navItems, contactItem, { href: "/privacy", label: "プライバシーポリシー", en: "Privacy" }].map((item) => (
+          {[...navItems, contactItem, { href: "/links", label: "リンク集", en: "Links" }, { href: "/privacy", label: "プライバシーポリシー", en: "Privacy" }].map((item) => (
             <Link key={item.href} href={item.href} className="text-ink hover:text-brand-blue">
               {item.label}
             </Link>
