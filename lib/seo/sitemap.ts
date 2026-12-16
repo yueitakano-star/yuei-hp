@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
 
 /** Pages that exist regardless of content. */
-export const STATIC_ROUTES = ["/", "/about", "/business", "/news", "/recruit", "/contact", "/privacy"] as const;
+export const STATIC_ROUTES = ["/", "/about", "/business", "/news", "/recruit", "/contact", "/privacy", "/links"] as const;
 
 export type SitemapInput = {
   baseUrl: string;
